@@ -1,7 +1,7 @@
-//your JS code here. If required.
 const squares = document.querySelectorAll(".square");
 
 squares.forEach((square) => {
+
     square.addEventListener("mouseenter", () => {
 
         squares.forEach((item) => {
@@ -15,8 +15,9 @@ squares.forEach((square) => {
     square.addEventListener("mouseleave", () => {
 
         squares.forEach((item) => {
-            item.style.backgroundColor = "#EBE6FA";
+            item.style.backgroundColor = "#E6E6FA";
         });
 
     });
+
 });
